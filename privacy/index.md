@@ -6,7 +6,7 @@ Gym AI er en app, der hjælper gymnaster og trænere med at analysere spring i T
 
 ## Hvem er ansvarlig?
 
-Dataansvarlig er Sander Jørgensen.
+Dataansvarlig er Silke Jørgensen.
 Kontakt: gymai.app.support@gmail.com
 
 ## Hvad gemmer appen på din telefon?
