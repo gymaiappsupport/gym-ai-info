@@ -6,7 +6,7 @@ Gym AI is an app that helps gymnasts and coaches analyse jumps in Tumbling, Tram
 
 ## Who is responsible?
 
-The data controller is Sander Jørgensen.
+The data controller is Silke Jørgensen.
 Contact: gymai.app.support@gmail.com
 
 ## What does the app store on your phone?
