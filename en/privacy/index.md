@@ -1,6 +1,6 @@
 # Privacy Policy for Gym AI
 
-Last updated: 14 November 2026
+Last updated: 18 December 2026
 
 Gym AI is an app that helps gymnasts and coaches analyse jumps in Tumbling, Trampette and Floor. This page explains what information the app uses, why, and what rights you have.
 
@@ -19,7 +19,7 @@ The following is stored only on your phone and does not leave it, unless stated 
 - Your planned sessions, goals and drill plans in the calendar
 - A marker that you have used your free analysis (just a timestamp, no personal information). It is stored in the phone's keychain and is not removed when you delete the app or all your data, so a reinstall does not give a new free analysis. It is reset after one year.
 
-You can delete all of this at any time in the app under **Profile → Delete all my data**. When you delete the app, the data is removed as well.
+You can delete all of this at any time in the app under **Profile → Delete all my data**. When you delete the app, the data is removed as well, except the marker for the free analysis.
 
 ## What is sent to a server?
 
@@ -55,12 +55,13 @@ Information may be processed outside the EU/EEA, including in the United States,
 
 ## Legal basis
 
-We process the frames based on your consent (GDPR Article 6(1)(a)). We use the anonymous user ID, the number of analyses and the IP address to run the service and protect it from misuse (Article 6(1)(f)).
+We process the frames based on your consent (GDPR Article 6(1)(a)). We use the anonymous user ID, the number of analyses and the IP address to run the service and protect it from misuse (Article 6(1)(f)). We use the information about your purchase and subscription to fulfil our agreement with you, so that you get access to what you have bought (Article 6(1)(b)).
 
 ## How long is the information kept?
 
-- On your phone: until you delete it or delete the app.
+- On your phone: until you delete it or delete the app. The marker for the free analysis is kept in the keychain for up to one year.
 - On our server: the number and time of your analyses and the IP address they were sent from are deleted automatically after 35 days. The anonymous user ID the app uses to count your analyses is kept for as long as you use the app.
+- At RevenueCat: information about your purchase and your anonymous user ID is kept under RevenueCat's own rules, for as long as it is needed for your subscription.
 
 ## Your rights
 
@@ -74,7 +75,7 @@ Information is sent encrypted between the app and the server.
 
 ## The analysis is an estimate
 
-The analysis is an estimate made by artificial intelligence based on images. It is not an official judge’s assessment and may contain errors.
+The analysis is an estimate made by artificial intelligence based on images. It is not an official judge's assessment and may contain errors.
 
 ## Changes
 
