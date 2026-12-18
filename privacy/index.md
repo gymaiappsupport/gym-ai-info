@@ -47,6 +47,8 @@ Appen er til gymnaster, trænere og forældre. Børn under 13 år bør kun bruge
 
 - **Anthropic** laver analysen af billederne med kunstig intelligens. Anthropic behandler oplysningerne efter deres egne vilkår: https://www.anthropic.com/legal/privacy
 - **Supabase** driver den server, som appen kommunikerer med, og gemmer et anonymt bruger-ID, antallet af analyser og den IP-adresse, der er nævnt ovenfor. Læs mere: https://supabase.com/privacy
+- Køb og abonnement
+Hvis du tegner et abonnement, behandler Apple betalingen. Vi bruger tjenesten RevenueCat (RevenueCat, Inc., USA) til at se, om dit abonnement er aktivt. RevenueCat modtager et anonymt bruger-ID og oplysninger om dit køb (hvilket abonnement, og hvornår det starter og udløber). Vi modtager ikke dine betalingsoplysninger, dit kortnummer eller dit navn.
 
 Vi sælger ikke oplysninger, og appen indeholder ingen reklamer og ingen sporing til markedsføring.
 
