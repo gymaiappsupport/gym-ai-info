@@ -17,6 +17,7 @@ The following is stored only on your phone and does not leave it, unless stated 
 - Frames taken from the videos
 - Your analyses and reports
 - Your planned sessions, goals and drill plans in the calendar
+- A marker that you have used your free analysis (just a timestamp, no personal information). It is stored in the phone's keychain and is not removed when you delete the app or all your data, so a reinstall does not give a new free analysis. It is reset after one year.
 
 You can delete all of this at any time in the app under **Profile → Delete all my data**. When you delete the app, the data is removed as well.
 
