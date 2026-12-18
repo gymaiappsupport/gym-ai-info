@@ -52,7 +52,7 @@ Hvis du tegner et abonnement, behandler Apple betalingen. Vi bruger tjenesten Re
 
 Vi sælger ikke oplysninger, og appen indeholder ingen reklamer og ingen sporing til markedsføring.
 
-Oplysninger kan blive behandlet uden for EU/EØS, bl.a. i USA, hos de to modtagere ovenfor, under de regler for overførsel af data, de selv har indgået.
+Oplysninger kan blive behandlet uden for EU/EØS, bl.a. i USA, hos de tre modtagere ovenfor, under de regler for overførsel af data, de selv har indgået.
 
 ## Hvad er det retlige grundlag?
 
