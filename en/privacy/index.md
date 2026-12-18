@@ -51,7 +51,7 @@ If you subscribe, Apple processes the payment. We use the service RevenueCat (Re
 
 We do not sell information, and the app contains no advertising and no tracking for marketing.
 
-Information may be processed outside the EU/EEA, including in the United States, by the two recipients above, under the data transfer rules they have put in place themselves.
+Information may be processed outside the EU/EEA, including in the United States, by the three recipients above, under the data transfer rules they have put in place themselves.
 
 ## Legal basis
 
