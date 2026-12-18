@@ -17,6 +17,7 @@ Følgende gemmes kun på din telefon og forlader den ikke, medmindre andet er n�
 - Billeder, der er trukket ud af videoerne
 - Dine analyser og rapporter
 - Dine planlagte træninger, mål og øvelsesprogrammer i kalenderen
+- En markering af, at du har brugt din gratis analyse (kun et tidspunkt, ingen personoplysninger). Den gemmes i telefonens nøglering og forsvinder ikke, når du sletter appen eller alle dine data, så en ny installation ikke giver en ny gratis analyse. Den nulstilles efter ét år.
 
 Du kan til enhver tid slette alle disse oplysninger i appen under **Profil → Slet alle mine data**. Når du sletter appen, forsvinder oplysningerne også.
 
