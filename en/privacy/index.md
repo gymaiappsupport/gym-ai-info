@@ -46,6 +46,8 @@ The app is for gymnasts, coaches and parents. Children under 13 should only use 
 
 - **Anthropic** analyses the frames using artificial intelligence. Anthropic processes the information under its own terms: https://www.anthropic.com/legal/privacy
 - **Supabase** runs the server the app communicates with, and stores an anonymous user ID, the number of analyses and the IP address described above. Read more: https://supabase.com/privacy
+- Purchases and subscription
+If you subscribe, Apple processes the payment. We use the service RevenueCat (RevenueCat, Inc., USA) to check whether your subscription is active. RevenueCat receives an anonymous user ID and information about your purchase (which subscription, and when it starts and ends). We do not receive your payment details, card number or name.
 
 We do not sell information, and the app contains no advertising and no tracking for marketing.
 
