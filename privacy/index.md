@@ -1,6 +1,6 @@
 # Privatlivspolitik for Gym AI
 
-Senest opdateret: 14. november 2026
+Senest opdateret: 18. december 2026
 
 Gym AI er en app, der hjælper gymnaster og trænere med at analysere spring i Tumble, Trampet og Gulv. Her kan du læse, hvilke oplysninger appen bruger, hvorfor, og hvilke rettigheder du har.
 
@@ -19,7 +19,7 @@ Følgende gemmes kun på din telefon og forlader den ikke, medmindre andet er n�
 - Dine planlagte træninger, mål og øvelsesprogrammer i kalenderen
 - En markering af, at du har brugt din gratis analyse (kun et tidspunkt, ingen personoplysninger). Den gemmes i telefonens nøglering og forsvinder ikke, når du sletter appen eller alle dine data, så en ny installation ikke giver en ny gratis analyse. Den nulstilles efter ét år.
 
-Du kan til enhver tid slette alle disse oplysninger i appen under **Profil → Slet alle mine data**. Når du sletter appen, forsvinder oplysningerne også.
+Du kan til enhver tid slette alle disse oplysninger i appen under **Profil → Slet alle mine data**. Når du sletter appen, forsvinder oplysningerne også, bortset fra markeringen om den gratis analyse.
 
 ## Hvad sendes til en server?
 
@@ -37,7 +37,6 @@ Oplysningerne sendes kun, hvis du har givet samtykke i appen. Du kan trække sam
 
 For at drive tjenesten og beskytte den mod misbrug gemmer vores server et anonymt bruger-ID, antallet og tidspunktet for dine analyser og den IP-adresse, forespørgslen kom fra. IP-adressen bruges kun til at begrænse misbrug (fx for mange analyser fra samme netværk). Du skal ikke oprette en konto eller give dit navn. Oplysningerne slettes automatisk efter 35 dage.
 
-
 ## Billeder af andre personer og børn
 
 Videoer kan vise børn og andre personer. Du må kun bruge videoer, hvor du har tilladelse fra de personer, der er med (eller deres forældre). Det bekræfter du i appen, før du kan analysere.
@@ -49,19 +48,20 @@ Appen er til gymnaster, trænere og forældre. Børn under 13 år bør kun bruge
 - **Anthropic** laver analysen af billederne med kunstig intelligens. Anthropic behandler oplysningerne efter deres egne vilkår: https://www.anthropic.com/legal/privacy
 - **Supabase** driver den server, som appen kommunikerer med, og gemmer et anonymt bruger-ID, antallet af analyser og den IP-adresse, der er nævnt ovenfor. Læs mere: https://supabase.com/privacy
 - **Apple og RevenueCat** (køb og abonnement): Hvis du tegner et abonnement, behandler Apple betalingen. Vi bruger tjenesten RevenueCat (RevenueCat, Inc., USA) til at se, om dit abonnement er aktivt. RevenueCat modtager et anonymt bruger-ID og oplysninger om dit køb (hvilket abonnement, og hvornår det starter og udløber). Vi modtager ikke dine betalingsoplysninger, dit kortnummer eller dit navn. Læs mere: https://www.revenuecat.com/privacy
+
 Vi sælger ikke oplysninger, og appen indeholder ingen reklamer og ingen sporing til markedsføring.
 
 Oplysninger kan blive behandlet uden for EU/EØS, bl.a. i USA, hos de tre modtagere ovenfor, under de regler for overførsel af data, de selv har indgået.
 
 ## Hvad er det retlige grundlag?
 
-Vi behandler billederne på baggrund af dit samtykke (GDPR artikel 6, stk. 1, litra a). Det anonyme bruger-ID og antal analyser bruger vi for at kunne drive tjenesten og beskytte den mod misbrug (artikel 6, stk. 1, litra f).
-
+Vi behandler billederne på baggrund af dit samtykke (GDPR artikel 6, stk. 1, litra a). Det anonyme bruger-ID og antal analyser bruger vi for at kunne drive tjenesten og beskytte den mod misbrug (artikel 6, stk. 1, litra f). Oplysningerne om dit køb og abonnement bruger vi for at kunne opfylde aftalen med dig, så du får adgang til det, du har købt (artikel 6, stk. 1, litra b).
 
 ## Hvor længe gemmes oplysningerne?
 
-- På din telefon: indtil du sletter dem eller appen.
+- På din telefon: indtil du sletter dem eller appen. Markeringen om den gratis analyse gemmes i nøgleringen i op til ét år.
 - På vores server: antallet og tidspunktet for dine analyser og den IP-adresse, de blev sendt fra, slettes automatisk efter 35 dage. Det anonyme bruger-ID, som appen bruger til at tælle dine analyser, gemmes, så længe du bruger appen.
+- Hos RevenueCat: oplysninger om dit køb og dit anonyme bruger-ID gemmes efter RevenueCats egne regler, så længe det er nødvendigt for dit abonnement.
 
 ## Dine rettigheder
 
