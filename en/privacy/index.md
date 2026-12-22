@@ -1,6 +1,6 @@
 # Privacy Policy for Gym AI
 
-Last updated: 18 December 2026
+Last updated: 22 December 2026
 
 Gym AI is an app that helps gymnasts and coaches analyse jumps in Tumbling, Trampette and Floor. This page explains what information the app uses, why, and what rights you have.
 
@@ -47,7 +47,7 @@ The app is for gymnasts, coaches and parents. Children under 13 should only use 
 
 - **Anthropic** analyses the frames using artificial intelligence. Anthropic processes the information under its own terms: https://www.anthropic.com/legal/privacy
 - **Supabase** runs the server the app communicates with, and stores an anonymous user ID, the number of analyses and the IP address described above. Read more: https://supabase.com/privacy
-- **Apple and RevenueCat** (purchases and subscription): If you subscribe, Apple processes the payment. We use the service RevenueCat (RevenueCat, Inc., USA) to check whether your subscription is active. RevenueCat receives an anonymous user ID and information about your purchase (which subscription, and when it starts and ends). We do not receive your payment details, card number or name. Read more: https://www.revenuecat.com/privacy
+- **Apple and RevenueCat** (purchases and subscription): If you subscribe, Apple processes the payment. We use the service RevenueCat (RevenueCat, Inc., USA) to check whether your subscription is active. RevenueCat receives an anonymous user ID and information about your purchase (which subscription, and when it starts and ends). The app also tells RevenueCat when the payment screen is shown, so we can see how many people view it and how many subscribe. This is sent with the same anonymous user ID and contains no videos, frames or information about you. We do not receive your payment details, card number or name. Read more: https://www.revenuecat.com/privacy
 
 We do not sell information, and the app contains no advertising and no tracking for marketing.
 
@@ -55,13 +55,13 @@ Information may be processed outside the EU/EEA, including in the United States,
 
 ## Legal basis
 
-We process the frames based on your consent (GDPR Article 6(1)(a)). We use the anonymous user ID, the number of analyses and the IP address to run the service and protect it from misuse (Article 6(1)(f)). We use the information about your purchase and subscription to fulfil our agreement with you, so that you get access to what you have bought (Article 6(1)(b)).
+We process the frames based on your consent (GDPR Article 6(1)(a)). We use the anonymous user ID, the number of analyses and the IP address to run the service and protect it from misuse (Article 6(1)(f)). We use the information about your purchase and subscription to fulfil our agreement with you, so that you get access to what you have bought (Article 6(1)(b)). We use the count of how many people view the payment screen to improve the service and the price of the subscription (Article 6(1)(f)).
 
 ## How long is the information kept?
 
 - On your phone: until you delete it or delete the app. The marker for the free analysis is kept in the keychain for up to one year.
 - On our server: the number and time of your analyses and the IP address they were sent from are deleted automatically after 35 days. The anonymous user ID the app uses to count your analyses is kept for as long as you use the app.
-- At RevenueCat: information about your purchase and your anonymous user ID is kept under RevenueCat's own rules, for as long as it is needed for your subscription.
+- At RevenueCat: information about your purchase, the count of payment screen views and your anonymous user ID is kept under RevenueCat's own rules, for as long as it is needed for your subscription.
 
 ## Your rights
 
